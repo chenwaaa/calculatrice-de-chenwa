@@ -1,9 +1,8 @@
 
-# Calculatrice en C
+# Calculatrice 
 
 ## Description
-Ce projet est une calculatrice simple
-developpee en langage C.
+Calculatrice scientifique développée en langage c, capable d'effectuer des calculs arithmétiques, trigonométriques, logarithmiques et exponentiels, avec gestion intégrée des erreurs.
 
 Elle permet de realiser quatre operations :
 - Addition
@@ -17,10 +16,5 @@ Elle permet de realiser quatre operations :
 - operations.h : declarations des fonctions
 
 ## Membres du groupe
-- Etudiant 1 : Nom
-- Etudiant 2 : Nom
-- Etudiant 3 : Nom
-- Etudiant 4 : Nom
+- Etudiant : Aymen Ben Hadj Kacem
 
-## Compilation
-gcc main.c operations.c -o calculatrice
